@@ -1,0 +1,6 @@
+simple/model/ModelTest.class
+simple/controller/Servlets/MainControllerTest.class
+simple/services/ValidatorTest.class
+simple/controller/Database/DatabaseManagerTest.class
+simple/controller/Database/DataConnectionManagerTest.class
+simple/controller/Database/DatabaseManagerMockTest.class

@@ -1,0 +1,5 @@
+simple/services/Validator.class
+simple/model/ParkData.class
+simple/controller/Servlets/MainController.class
+simple/controller/Database/DataConnectionManager.class
+simple/controller/Database/DatabaseManager.class

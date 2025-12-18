@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app version="3.0" xmlns="http://java.sun.com/xml/ns/javaee" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://java.sun.com/xml/ns/javaee http://java.sun.com/xml/ns/javaee/web-app_3_0.xsd">
+	
+	<display-name>SimpleApp</display-name>
+	<welcome-file-list>
+		<welcome-file>ControllerServlet</welcome-file>
+	</welcome-file-list>
+
+	
+	
+	
+	<servlet>
+		<servlet-name>MainController</servlet-name>
+		<servlet-class>simple.controller.Servlets.MainController</servlet-class>
+	</servlet>
+
+	<servlet-mapping>
+		<servlet-name>MainController</servlet-name>
+		<url-pattern>/MainController</url-pattern>
+	</servlet-mapping>
+	
+	
+	<error-page>
+		<exception-type>java.lang.Throwable</exception-type>
+		<location>/error.jsp</location>
+	</error-page>
+
+	
+	<servlet>
+		<servlet-name>error</servlet-name>
+		<jsp-file>/error.jsp</jsp-file>
+	</servlet>
+
+	<servlet-mapping>
+		<servlet-name>error</servlet-name>
+		<url-pattern>/error</url-pattern>
+	</servlet-mapping>
+	
+	
+	
+	
+	
+	
+	<servlet>
+		<servlet-name>SelectParksController</servlet-name>
+		<servlet-class>simple.controller.Servlets.SelectParksController</servlet-class>
+	</servlet>
+
+	<servlet-mapping>
+		<servlet-name>SelectParksController</servlet-name>
+		<url-pattern>/SelectParksController</url-pattern>
+	</servlet-mapping>
+	
+
+	
+	
+	<servlet>
+		<servlet-name>InputServlet</servlet-name>
+		<servlet-class>simple.controller.Servlets.InputServlet</servlet-class>
+	</servlet>
+
+	<servlet-mapping>
+		<servlet-name>InputServlet</servlet-name>
+		<url-pattern>/InputServlet</url-pattern>
+	</servlet-mapping>
+	
+	
+
+	
+</web-app>
